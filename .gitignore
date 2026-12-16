@@ -1,0 +1,14 @@
+# Never commit the guard's own audit log: it records real tool traffic
+# from a real machine. Key-only or not, it is local operational data.
+calls.log
+*.log
+
+# Local rule overrides
+rules.local.ps1
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

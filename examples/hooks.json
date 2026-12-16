@@ -1,0 +1,19 @@
+{
+  "_comment": [
+    "Example PreToolUse wiring. The real path and schema are agent-specific:",
+    "check your agent's hook documentation. On the Gemini/Antigravity CLI this",
+    "belongs in ~/.gemini/config/hooks.json and is NOT read from the CLI's own",
+    "settings.json -- putting it there fails silently.",
+    "The matcher is '*' deliberately: a guard that only sees some tool calls is",
+    "a guard you cannot reason about."
+  ],
+  "hooks": [
+    {
+      "name": "credential-guard",
+      "event": "PreToolUse",
+      "matcher": "*",
+      "timeoutSeconds": 15,
+      "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.agent-guard\\agent-guard.ps1\""
+    }
+  ]
+}
