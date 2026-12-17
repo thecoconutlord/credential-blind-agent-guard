@@ -4,8 +4,8 @@
     "check your agent's hook documentation. On the Gemini/Antigravity CLI this",
     "belongs in ~/.gemini/config/hooks.json and is NOT read from the CLI's own",
     "settings.json -- putting it there fails silently.",
-    "The matcher is '*' deliberately: a guard that only sees some tool calls is",
-    "a guard you cannot reason about."
+    "The matcher is '*' on purpose. A guard that only sees some of the tool",
+    "calls is one you cannot reason about."
   ],
   "hooks": [
     {

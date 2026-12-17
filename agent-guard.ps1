@@ -9,7 +9,7 @@
   statement of intent. It is NOT containment. If the agent runs as your own
   user account, it can reach anything you can reach, and a determined or
   sufficiently creative agent can work around a pattern match. Treat it as a
-  tripwire and a seatbelt, not a sandbox. See the README's Threat model.
+  tripwire and a seatbelt, not a sandbox. See the README.
 
   Design notes that matter (each of these is a bug that was actually hit):
 

@@ -44,6 +44,8 @@ path to the credentials. This guard is what you use *in addition*.
   so a blocked command cannot be parked in a script and run later.
 * Optionally keeps a key only audit log: tool name, argument *key names*, and
   the decision. Never values, so the log itself cannot leak a secret.
+* **Fails to `ask`, never silently to `allow`.** Empty stdin, malformed JSON and
+  unrecognised tools all get a human prompt instead of a pass.
 
 ## Install
 
